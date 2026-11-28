@@ -1,2 +1,3 @@
-// المتغيّر الوحيد لبريد الدعم (يحدده المالك). بعد تغييره شغّل: node build.mjs
-window.SUPPORT_EMAIL = "info@ssunnah.com";
+// متغيّرات التواصل في صفحتي الدعم والخصوصية. بعد تغييرها شغّل: node build.mjs
+window.SUPPORT_WHATSAPP = "96597400062";
+window.SUPPORT_WHATSAPP_DISPLAY = "+965 9740 0062";

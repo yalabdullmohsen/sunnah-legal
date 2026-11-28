@@ -4,7 +4,7 @@
 
 ## الملفات
 
-`src/` المصدر، و`build.mjs` يولّد منه `privacy.html` و`support.html`، و`config.js` فيه المتغيرات (مثل بريد الدعم).
+`src/` المصدر، و`build.mjs` يولّد منه `privacy.html` و`support.html`، و`config.js` فيه المتغيرات (رقم واتساب الدعم).
 
 `counter/` صفحة تحويل قديمة إلى islamkwt.com، تبقى حتى لا تنكسر الروابط القديمة.
 
